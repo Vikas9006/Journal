@@ -1,0 +1,25 @@
+{
+  "name": "journal",
+  "version": "1.0.0",
+  "description": "This is a journal app",
+  "main": "index.js",
+  "scripts": {
+    "dev": "concurrently -n CLIENT,SERVER -c green,yellow \"npm run dev --prefix client\" \"npm run dev --prefix server\"",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Vikas9006/Journal.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Vikas9006/Journal/issues"
+  },
+  "homepage": "https://github.com/Vikas9006/Journal#readme",
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
